@@ -1,0 +1,142 @@
+body {
+	box-sizing: border-box;
+	margin: 0;
+	font-family: "Candara Light";
+	line-height: 1.5;
+	background-color: #fafafa;
+}
+
+.logo {
+	width: 180px;
+	height: 80px;
+}
+
+header {
+	display: flex;
+	width: 100%;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+.banner-img, .banner-text {
+	width: 32%;
+}
+
+.banner-img img {
+	width: 100%;
+}
+
+.banner-text {
+	text-align: center;
+	font-family: 'Trebuchet MS';
+}
+
+.banner-text p, .sub-title p {
+	color: grey;
+}
+
+.banner-text h1 {
+	font-size: 50px;
+}
+
+button {
+	border-radius: 50px;
+	padding: 15px 40px;
+	background: cadetblue;
+	color: white;
+	font-weight: bolder;
+	border: none;
+}
+
+nav, footer {
+	width: 100%;
+	padding: 20px 0;
+	text-align: center;
+	background: lightgray;
+	font-weight: bolder;
+}
+
+nav {
+	background: none;
+}
+
+a {
+	margin: 0 5px;
+}
+
+footer h2 {
+	font-family: 'Trebuchet MS';
+}
+.title {
+	text-align: center;
+	margin: 20px 0 0 0 ;
+	color: cadetblue;
+	text-transform: uppercase;
+	font-family: 'Trebuchet MS';
+	font-size: xx-small;
+}
+
+.sub-title {
+	width: 60%;
+	margin: 0 auto 80px;
+	text-align: center;
+	font-family: 'Trebuchet MS';
+}
+
+.form-box {
+	width: 40%;
+	margin: -50px auto 40px;
+}
+
+input {
+	display: block;
+	padding: 10px;
+	width: 100%;
+	margin-bottom: 10px;
+}
+
+.form-box button {
+	border-radius: 0;
+}
+.hobbies {
+	width: 80%;
+	margin: 0 auto 50px;
+	display: flex;
+	justify-content: space-evenly;
+	flex-wrap: wrap;
+} 
+
+.hobby {
+	width: 30%;
+}
+
+.hobby-image {
+	width: 100%;
+	border-radius: 10px;
+}
+
+.hobby-title, .hobby-text {
+	text-align: center;
+}
+
+@media screen and (max-width: 900px) {
+	.banner-img {
+		width: 50%;
+	}
+
+	.banner-text {
+		display: none;
+	}
+
+	.sub-title {
+		width: 80%;
+	}
+
+	.form-box {
+		width: 80%;
+	}
+
+	.hobby {
+		width: 100%;
+	}
+}
